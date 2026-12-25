@@ -1,0 +1,6 @@
+{
+  "name": "Gabarito MZ",
+  "description": "Treina com questões reais de Matemática da UEM, descobre a tua isca e gabarita o exame de admissão. Offline, com KaTeX, folha óptica, caderno de erros e modo explicação simples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

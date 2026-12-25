@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  body {
+    background-color: #f7f8fa;
+    color: #0f1729;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  .dark body {
+    background-color: #0c1118;
+    color: #f1f5f9;
+  }
+}
+
+/* KaTeX optical refinement */
+.katex {
+  font-size: 1.04em;
+  line-height: 1.45;
+}
+
+.katex-display {
+  margin: 0.75rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+.dark .katex {
+  color: #f1f5f9;
+}
+
+/* Subtle optical paper dot grid for question sheet header/accent */
+.optical-grid {
+  background-image: radial-gradient(rgba(15, 23, 41, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.dark .optical-grid {
+  background-image: radial-gradient(rgba(241, 245, 249, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Tabular numerals helper */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Mobile safe area spacing */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

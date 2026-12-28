@@ -18,6 +18,7 @@ import {
 import { Disciplina, getQuestionDisciplina, OPTION_LETTERS, OptionLetter, Question, Tema } from '../types';
 import { TEXTOS_BASE } from '../data/texts';
 import { MathText } from './MathText';
+import { QuestionChart } from './QuestionChart';
 
 interface QuestionSessionViewProps {
   questions: Question[];
@@ -477,6 +478,11 @@ export function QuestionSessionView({
           <div className="text-base sm:text-lg leading-relaxed text-[#0F1729] dark:text-[#F1F5F9] font-medium whitespace-pre-line">
             <MathText text={currentQuestion.enunciado} />
           </div>
+
+          {/* Embedded Chart / Graph (bar, line, pie, function plot) */}
+          {currentQuestion.grafico && (
+            <QuestionChart chart={currentQuestion.grafico} />
+          )}
 
           {/* Hints Bar */}
           {mode !== 'simulado' && !isChecked && (

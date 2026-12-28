@@ -1,4 +1,5 @@
 import { Question } from '../types';
+import { PERCENT_CHARTS_QUESTIONS } from './percentChartsQuestions';
 
 export const INITIAL_QUESTIONS: Question[] = [
   // ==================== MÓDULO (4 questões) ====================
@@ -1307,4 +1308,5 @@ export const INITIAL_QUESTIONS: Question[] = [
     dica1: 'Do 1º ao 4º termo, quantas vezes multiplicas por $q = 3$?',
     dica2: 'Calcula $a_4 = 2 \\cdot 3^3$.',
   },
+  ...PERCENT_CHARTS_QUESTIONS,
 ];

@@ -10,7 +10,8 @@ export type TemaMatematica =
   | 'Derivadas'
   | 'Combinatória'
   | 'Lógica'
-  | 'PA/PG';
+  | 'PA/PG'
+  | 'Percentagem e Gráficos';
 
 export type TemaPortugues =
   | 'Interpretação'
@@ -30,6 +31,7 @@ export type CategoriaErro =
   | 'Racionalização'
   | 'Simplificação'
   | 'Fórmula ou Conceito'
+  | 'Percentagem e Gráficos'
   | 'Leitura'
   | 'Interpretação'
   | 'Orações e Conectivos'
@@ -46,6 +48,61 @@ export interface TextoBase {
   paragrafos: string[];
 }
 
+export interface BarChartData {
+  type: 'bar';
+  title: string;
+  subtitle?: string;
+  unit?: string;
+  yMax?: number;
+  yStep?: number;
+  items: { label: string; value: number; highlight?: boolean }[];
+}
+
+export interface LineChartData {
+  type: 'line';
+  title: string;
+  subtitle?: string;
+  xLabel?: string;
+  yLabel?: string;
+  unit?: string;
+  yMin?: number;
+  yMax?: number;
+  yStep?: number;
+  points: { label: string; value: number; highlight?: boolean }[];
+}
+
+export interface PieChartData {
+  type: 'pie';
+  title: string;
+  subtitle?: string;
+  unit?: string;
+  totalLabel?: string;
+  slices: { label: string; value: number }[];
+}
+
+export interface FunctionPlotData {
+  type: 'function';
+  title: string;
+  subtitle?: string;
+  xMin: number;
+  xMax: number;
+  yMin: number;
+  yMax: number;
+  xStep?: number;
+  yStep?: number;
+  curve: [number, number][];
+  secondaryCurve?: [number, number][];
+  curveLabel?: string;
+  secondaryLabel?: string;
+  keyPoints?: { x: number; y: number; label: string; hollow?: boolean }[];
+}
+
+export type QuestionChartData =
+  | BarChartData
+  | LineChartData
+  | PieChartData
+  | FunctionPlotData;
+
 export interface Question {
   id: string;
   disciplina?: Disciplina;
@@ -54,6 +111,7 @@ export interface Question {
   numeroOriginal?: number;
   tema: Tema;
   textoBaseId?: string;
+  grafico?: QuestionChartData;
   dificuldade: Dificuldade;
   categoriaErro: CategoriaErro;
   enunciado: string;
@@ -150,6 +208,7 @@ export const TEMAS_MATEMATICA: TemaMatematica[] = [
   'Combinatória',
   'Lógica',
   'PA/PG',
+  'Percentagem e Gráficos',
 ];
 
 export const TEMAS_PORTUGUES: TemaPortugues[] = [
@@ -173,6 +232,7 @@ export const ERROR_CATEGORIES_MATEMATICA: CategoriaErro[] = [
   'Racionalização',
   'Simplificação',
   'Fórmula ou Conceito',
+  'Percentagem e Gráficos',
   'Leitura',
 ];
 

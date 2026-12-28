@@ -18,6 +18,7 @@ import {
   Question,
 } from '../types';
 import { MathText } from './MathText';
+import { QuestionChart } from './QuestionChart';
 
 interface ErrorNotebookViewProps {
   errors: Record<string, ErrorEntry>;
@@ -402,6 +403,10 @@ export function ErrorNotebookView({
               <div className="text-sm sm:text-base font-medium text-[#0F1729] dark:text-[#F1F5F9] leading-relaxed whitespace-pre-line">
                 <MathText text={question.enunciado} />
               </div>
+
+              {question.grafico && (
+                <QuestionChart chart={question.grafico} />
+              )}
 
               <div className="rounded-xl bg-[#C83232]/[0.06] dark:bg-[#C83232]/15 border border-[#C83232]/20 p-4 text-sm text-[#7F1D1D] dark:text-[#FECACA] leading-relaxed">
                 <strong>Isca da Letra {entry.wrongLetter}:</strong>{' '}

@@ -150,6 +150,23 @@ export const CHEATSHEETS: CheatsheetEntry[] = [
     ],
     iscaClassica: 'Multiplicar por $n$ em vez de $(n-1)$ no termo geral ou esquecer $a_1$ na soma.',
   },
+  {
+    disciplina: 'Matemática II',
+    tema: 'Percentagem e Gráficos',
+    resumoCurto: 'Usa fatores multiplicativos em percentagens e lê sempre os eixos, unidades e legendas dos gráficos.',
+    formulas: [
+      { label: 'Aumento e desconto', formula: '$V_{\\text{final}} = V_0 \\cdot (1 + i) \\quad \\text{ou} \\quad V_0 \\cdot (1 - i)$' },
+      { label: 'Variação percentual', formula: '$\\Delta\\% = \\frac{V_{\\text{novo}} - V_{\\text{antigo}}}{V_{\\text{antigo}}} \\times 100\\%$' },
+      { label: 'Ângulo no gráfico circular', formula: '$\\theta = \\frac{p\\%}{100} \\times 360^\\circ$' },
+      { label: 'Juro simples e montante', formula: '$J = C \\cdot i \\cdot t,\\quad M = C + J$' },
+    ],
+    macetes: [
+      'Aumentou $20\\%$ e baixou $20\\%$ NÃO volta ao início: $1{,}20 \\times 0{,}80 = 0{,}96$ (queda de $4\\%$).',
+      'Para achar $10\\%$ de cabeça corta o último zero (ou anda a vírgula uma casa para a esquerda).',
+      'Em gráficos de funções: $f(x) \\ge 0$ lê-se acima/no eixo $x$; $f(x) < g(x)$ lê-se onde $f$ fica por baixo de $g$.',
+    ],
+    iscaClassica: 'Responder só o valor do desconto/juro em vez do valor final, ou dividir a variação pelo valor final em vez do inicial!',
+  },
 
   // ==================== PORTUGUÊS II ====================
   {

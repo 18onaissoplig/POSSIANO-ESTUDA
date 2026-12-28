@@ -28,6 +28,7 @@ const VALID_TEMAS_MATEMATICA = [
   'Combinatória',
   'Lógica',
   'PA/PG',
+  'Percentagem e Gráficos',
 ];
 
 const VALID_TEMAS_PORTUGUES = [
@@ -45,6 +46,7 @@ const VALID_ERROR_CATEGORIES_MAT = [
   'Racionalização',
   'Simplificação',
   'Fórmula ou Conceito',
+  'Percentagem e Gráficos',
   'Leitura',
 ];
 
@@ -115,6 +117,14 @@ const VARIATION_ANGLES: Record<string, string[]> = {
     'condição para três termos consecutivos formarem uma PA ou PG',
     'termo geral $a_n$ de uma progressão geométrica (PG)',
     'soma dos infinitos termos de uma PG convergente ($|q| < 1$)',
+  ],
+  'Percentagem e Gráficos': [
+    'desconto ou aumento percentual simples com preços em meticais (MT), distinguindo valor do desconto do preço final',
+    'aumentos e descontos sucessivos (ex: +20% e depois -20%) usando fatores multiplicativos',
+    'percentagem reversa para descobrir o preço original antes de um aumento ou desconto',
+    'variação percentual entre dois valores apresentados numa pequena tabela de barras/anos no enunciado',
+    'ângulo central de um setor em gráfico circular ($360^\\circ$) e cálculo de média mensal',
+    'juro simples e montante final ($J = Cit$, $M = C + J$) em contexto bancário',
   ],
   Interpretação: [
     'inferência da ideia principal a partir de um microtexto informativo inédito sobre tecnologia/sociedade',

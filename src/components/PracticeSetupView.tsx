@@ -202,7 +202,7 @@ export function PracticeSetupView({
                 Prova de Matemática II
               </h2>
               <p className="mt-2 text-sm text-[#526071] dark:text-[#94A3B8] leading-relaxed">
-                Questões baralhadas de Módulo, Radicais, Funções, Limites, Derivadas, Combinatória, Lógica e PA/PG.
+                Questões baralhadas de Módulo, Radicais, Funções, Limites, Derivadas, Combinatória, Lógica, PA/PG e Percentagem e Gráficos.
               </p>
             </div>
             <button

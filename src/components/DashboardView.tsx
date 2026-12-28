@@ -147,7 +147,7 @@ export function DashboardView({
             </h1>
 
             <p className="text-[15px] sm:text-base text-[#526071] dark:text-[#94A3B8] leading-relaxed max-w-xl">
-              Bora, pae! Banco completo com 40 questões de Matemática II e 48 de Português II (3 textos-base), folha óptica, resumos de fórmulas e explicações em modo simples.
+              Bora, pae! Banco completo com 52 questões de Matemática II (incluindo % e gráficos) e 48 de Português II (3 textos-base), folha óptica, resumos e explicações em modo simples.
             </p>
           </div>
 
